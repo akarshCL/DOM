@@ -1,21 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="text-3xl font-bold underline">
+      Hello world!
+    </h1>
 
-</head>
-<body>
-    <h1>Javascript</h1>
-    <h1 class="head2">hello</h1>
-    <h1 id="head3">guys!!</h1>
-    <button id="btn">Click Me</button>
-<div id="container">
+    <a href="./index.html">Click me</a>
+     <a href="#">Click me</a>
 
-</div>
 
-    <script src="./script.js"></script>
-</body>
+     <form id="myForm">
+      <input  type="text" id="name" placeholder="Please enter your name" />
+      <input type="email" id="email" placeholder="Please enter your email" />
+      <button type="submit">Submit</button>
+     </form>
+
+     <div id="result" class="toggle" >
+      <div id="fetchData"></div>
+
+     </div>
+     <script src="./script.js"></script>
+  </body>
 </html>
